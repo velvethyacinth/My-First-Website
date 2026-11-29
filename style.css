@@ -26,7 +26,7 @@ h2 {
   font-weight: 700;
   font-size: 18px;
   font-style: normal;
-  color: #d8b94f;
+  color: #86BCA1;
 }
 
 h3{
@@ -34,12 +34,12 @@ h3{
   font-weight: 300;
   font-size: 18px;
   font-style: normal;
-  color: #f2e9d8;
+  color: #E8DCD2;
 }
 
 /* paragraphs */
 p {
-    color: #f2e9d8;
+    color: #E8DCD2;
     font-size: 18px;
     margin-top: 0;
     margin-bottom: 1rem;
