@@ -4,19 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=IBM+Plex+Sans+Thai+Looped:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=IBM+Plex+Sans+Thai+Looped:wght@400;500;700&display=swap" rel="stylesheet">
     <title>Cedar Tierney's Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <!--nav bar-->
-    
+
     <nav aria-label="Main navigation">
         <a href="index.html" class="nav-brand">
             <img src="images/logo.png" alt="Cedar Tierney">
-        </a>    
+        </a>
         <ul>
             <li><a href="#about">Home</a></li>
             <li><a href="aboutme.html">About Me</a></li>
@@ -29,103 +29,108 @@
     <div class="hero">
         <video autoplay loop muted plays-inline class="back-video">
             <source src="images/video.mp4" type="video/mp4">
-        </video>    
-    </div>    
-    
+        </video>
+    </div>
+
 <!--hero section-->
 
     <main class="home-layout">
-            <section id="about" class="about-sec">
-  <div class="about-copy">
-    <h1 class="mobile-center-heading">I'm Cedar Tierney. <span><br>a Web Designer,<br>Event Planner,<br>and Content Creator.</span></h1>
-    <p>I pour my heart (and sometimes soul) into creative work. Fun fact, you're looking at an example right now, I coded this website through GitHub. Thanks for stopping by!</p>
-    <div class="btn-box">
-      <a href="portfolio.html" class="btn-1">View My Work</a>
-      <a href="#contact" class="btn-2">Contact Me</a>
-    </div>
-  </div>
+        <section id="about" class="about-sec">
+            <div class="about-copy">
+                <h1 class="mobile-center-heading">I'm Cedar Tierney. <span><br>a Web Designer,<br>Event Planner,<br>and Content Creator.</span></h1>
+                <p>I pour my heart (and sometimes soul) into creative work. Fun fact, you're looking at an example right now, I coded this website through GitHub. Thanks for stopping by!</p>
+                <div class="btn-box">
+                    <a href="portfolio.html" class="btn-1">View My Work</a>
+                    <a href="#contact" class="btn-2">Contact Me</a>
+                </div>
+            </div>
+        </section>
 
 <!--featured work section + project gallery-->
 
         <section class="featured-work">
             <h2 class="mobile-center-heading">Featured Work</h2>
         </section>
-<!--first project-->
-     <section id="projects" class="projects">
-  <div class="projects-grid">
-    <div class="projects-card">
-      <img src="images/project-1.png" alt="">
-      <h3>Noticiero Móvil Branding Identity</h3>
-      <p>Project Description</p>
-      <a href="portfolio.html" class="btn-3">Learn More</a>
-    </div>
-<!--second project-->   
-         <div class="projects-card">
-      <img src="images/project-2.png" alt="">
-      <h3>CustomsByAlo E-Commerce Store</h3>
-      <p>Project Description</p>
-      <a href="portfolio.html" class="btn-4">Learn More</a>
-    </div>
-<!--third project-->      
-            <div class="projects-card">
-      <img src="images/project-3.png" alt="">
-      <h3>Brushfire Poetry Night</h3>
-      <p>Project Description</p>
-      <a href="portfolio.html" class="btn-5">Learn More</a>
-    </div>
-  </div>
-</section>
-<!--contact me section + form-->
-        
-        <section id= "contact" class ="contact-form">
-            <h2 class = "contact-me">Contact <span>Me</span></h2>    
-            <form action ="#">
-                <div class ="input-box">
-                    <input type="text" placeholder="Full Name">
-                    <input type="email"
-                        placeholder="Email">
-                    
-                </div>    
-                <div class ="input-box">
-                    <input type="text"
-                        placeholder="Subject">
-                </div>    
 
-                <textarea name="" id="" cols="30" rows ="10" placeholder="Your Message"></textarea>
-                <input type="submit" value="Send"
-                    class="btn-6">
+<!--first project-->
+
+        <section id="projects" class="projects">
+            <div class="projects-grid">
+                <div class="projects-card">
+                    <img src="images/project-1.png" alt="">
+                    <h3>Noticiero Móvil Branding Identity</h3>
+                    <p>Project Description</p>
+                    <a href="portfolio.html" class="btn-3">Learn More</a>
+                </div>
+
+<!--second project-->
+
+                <div class="projects-card">
+                    <img src="images/project-2.png" alt="">
+                    <h3>CustomsByAlo E-Commerce Store</h3>
+                    <p>Project Description</p>
+                    <a href="portfolio.html" class="btn-4">Learn More</a>
+                </div>
+
+<!--third project-->
+
+                <div class="projects-card">
+                    <img src="images/project-3.png" alt="">
+                    <h3>Brushfire Poetry Night</h3>
+                    <p>Project Description</p>
+                    <a href="portfolio.html" class="btn-5">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+<!--contact me section + form-->
+
+        <section id="contact" class="contact-form">
+            <h2 class="contact-me">Contact <span>Me</span></h2>
+            <form action="#">
+                <div class="input-box">
+                    <input type="text" placeholder="Full Name">
+                    <input type="email" placeholder="Email">
+                </div>
+                <div class="input-box">
+                    <input type="text" placeholder="Subject">
+                </div>
+                <textarea name="message" id="message" cols="30" rows="10" placeholder="Your Message"></textarea>
+                <input type="submit" value="Send" class="btn-6">
             </form>
+        </section>
 
 <!--footer section-->
 
         <footer class="footer">
-
             <div class="social">
                 <a href="https://www.instagram.com/rsj_ctierney">
-        <img src="images/bx-instagram.svg" alt="Instagram">
-    </a>
-    <a href="https://www.linkedin.com/in/cedar-tierney-rsj/">
-        <img src="images/bx-linkedin-square.svg" alt="LinkedIn">
-    </a>
-    <a href="https://github.com/velvethyacinth">
-        <img src="images/bx-github.svg" alt="GitHub">
-    </a>
-            </div>    
-            
+                    <img src="images/bx-instagram.svg" alt="Instagram">
+                </a>
+                <a href="https://www.linkedin.com/in/cedar-tierney-rsj/">
+                    <img src="images/bx-linkedin-square.svg" alt="LinkedIn">
+                </a>
+                <a href="https://github.com/velvethyacinth">
+                    <img src="images/bx-github.svg" alt="GitHub">
+                </a>
+            </div>
+
             <ul class="list">
                 <li>
                     <a href="aboutme.html">About Me</a>
-                </li> 
-                 <li>
+                </li>
+                <li>
                     <a href="portfolio.html">Portfolio</a>
-                </li> 
-                 <li>
-                    <a href="#contact-form">Contact</a>
-                </li> 
-            </ul>    
+                </li>
+                <li>
+                    <a href="#contact">Contact</a>
+                </li>
+            </ul>
 
-            <p class="copyright">@ 2026 Cedar Tierney | All Rights Reserved</p>    
-            
-              <script src="index.js"></script>
+            <p class="copyright">@ 2026 Cedar Tierney | All Rights Reserved</p>
+        </footer>
+    </main>
+
+    <script src="index.js"></script>
 </body>
 </html>
