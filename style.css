@@ -148,22 +148,6 @@ p {
     background-color: #d8b94f;
 }
 
-.img-box {
-    grid-column: 2;
-    grid-row: 1 / span 3;
-    justify-self: center;
-    width: 100%;
-    max-width: 540px;
-}
-
-.img-box img {
-    display: block;
-    width: 100%;
-    max-width: 540px;
-    height: 600px;
-    object-fit: cover;
-}
-
 /*featured projects header + grid*/
 
 .featured-work h2 {
