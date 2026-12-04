@@ -326,7 +326,7 @@ p {
 }
 
 .footer ul li a {
-  color: #292c35;
+  color: #E2E8CE;
   text-decoration: none;
   border-bottom: 3px solid transparent;
   transition: 0.3s ease;
@@ -345,7 +345,7 @@ p {
   margin-top: 15px;
   text-align: center;
   font-size: 12px;
-  color: #292c35;
+  color: #E2E8CE;
 }
 
 /* Mobile Layout Fixes (767px and down) */
