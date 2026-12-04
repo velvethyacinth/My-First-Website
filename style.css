@@ -275,7 +275,7 @@ p {
   bottom: 0;
   width: 100%;
   padding: 40px 0;
-  background-color: #292c35;
+  background-color: transparent;
 }
 
 .footer .social {
@@ -655,7 +655,7 @@ nav {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background-color: #292C35;
+  background-color: transparent;
   margin-bottom: 1.5rem;
 }
 
@@ -690,7 +690,7 @@ nav a:visited {
 nav a:hover,
 nav a:active {
   color: #f2e9d8;
-  background-color: #292c35;
+  background-color: transparent;
   text-decoration: none;
 }
 
