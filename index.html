@@ -8,6 +8,41 @@
     <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=IBM+Plex+Sans+Thai+Looped:wght@400;500;700&display=swap" rel="stylesheet">
     <title>Cedar Tierney's Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        .hero {
+            position: absolute;
+            inset: 0 0 auto;
+            height: 100vh;
+            z-index: 0;
+            overflow: hidden;
+            isolation: isolate;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            pointer-events: none;
+            background:
+                linear-gradient(0deg, #262626 0%, rgba(38, 38, 38, 0) 26%),
+                linear-gradient(90deg, #262626 0%, #262626 36%, rgba(38, 38, 38, 0.6) 54%, rgba(38, 38, 38, 0) 82%);
+        }
+
+        .back-video {
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 0;
+        }
+
+        nav,
+        .home-layout {
+            position: relative;
+            z-index: 2;
+        }
+    </style>
 </head>
 <body>
 
@@ -31,27 +66,6 @@
             <source src="images/video.mp4" type="video/mp4">
         </video>
     </div>
-
-    <div style="position: absolute; right: hidden; isolation: isolate; object-fit: cover; opacity: 0.5; background: #262626">
-
-        <div aria-hidden="true"
-    style="position: absolute; left: 0; top: 0; width: 100%; height: 100%;
-           pointer-events: none;
-           background:
-             rgba(38,38,38,0,4)
-    </div> 
-
-  <!-- 2. Overlay: same wrapper, covers everything, sits above the video -->
-  <div aria-hidden="true"
-    style="position: absolute; left: 0; top: 0; width: 100%; height: 100%;
-           pointer-events: none;
-           background:
-             linear-gradient(0deg,  #262626 0%, rgba(38,38,38,0) 26%),
-             linear-gradient(90deg, #262626 0%, #262626 36%, rgba(38,38,38,0.6) 54%, rgba(38,38,38,0) 82%)"></div>
-
-  <!-- 3. Header and hero content need z-index: 2 to stay above both -->
-  <header style="position: relative; z-index: 2; ...">
-</div>
 
 <!--hero section-->
 
