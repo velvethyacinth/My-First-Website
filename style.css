@@ -683,13 +683,13 @@ nav a:link,
 nav a:visited {
   display: block;
   padding: 14px 16px;
-  color: #F2E9D8;
+  color: #E2E8CE;
   text-decoration: none;
 }
 
 nav a:hover,
 nav a:active {
-  color: #f2e9d8;
+  color: #262626;
   background-color: transparent;
   text-decoration: none;
 }
