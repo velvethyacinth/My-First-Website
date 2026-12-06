@@ -125,7 +125,7 @@ p {
 
 .about-sec .btn-1 {
   padding: 15px 28px;
-  background-color: #E2E8CE;
+  background-color: #ffffff;
   color: #262626;
   border: 2px solid transparent;
   border-radius: 8px;
@@ -138,12 +138,12 @@ p {
 }
 
 .btn-1:hover {
-  background-color: #e47b5e;
+  background-color: #ACBFA4;
 }
 
 .about-sec .btn-2 {
   padding: 15px 28px;
-  background-color: #E2E8CE;
+  background-color: #ffffff;
   color: #262626;
   border: 2px solid transparent;
   border-radius: 8px;
@@ -156,7 +156,7 @@ p {
 }
 
 .btn-2:hover {
-  background-color: #d8b94f;
+  background-color: #E2E8CE;
 }
 
 /*featured projects header + grid*/
