@@ -1,74 +1,40 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Portfolio | Cedar Tierney</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=IBM+Plex+Sans+Thai+Looped:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <script src="index.js" defer></script>
-  </head>
-
-  <body>
-
-     <nav aria-label="Main navigation">
-        <a href="index.html" class="nav-brand">
-            <img src="images/logo.png" alt="Cedar Tierney">
-        </a>
-        <ul>
-            <li><a href="#about">Home</a></li>
-            <li><a href="aboutme.html">About</a></li>
-            <li><a href="portfolio.html">Portfolio</a></li>
-            <li><a href="resume.html">Resume</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
-
-    <main>
-      <h1 class="mobile-center-heading">Portfolio <span>Collection</span></h1>
-
-        <div
-          class="portfolio-filters"
-          id="portfolio-filters"
-          role="group"
-          aria-label="Filter projects"
-        ></div>
-
-        <div class="portfolio-grid" id="portfolio-grid" aria-live="polite"></div>
-      </section>
-    </main>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | Cedar Tierney</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=IBM+Plex+Sans+Thai+Looped:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="mobile.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <nav aria-label="Main navigation">
+    <a href="index.html" class="nav-brand"><img src="images/logo.png" alt="Cedar Tierney"></a>
+    <ul>
+      <li><a href="index.html#about">Home</a></li>
+      <li><a href="aboutme.html">About</a></li>
+      <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <main>
+    <h1 class="mobile-center-heading">Portfolio <span>Collection</span></h1>
+    <div class="portfolio-filters" id="portfolio-filters" role="group" aria-label="Filter projects"></div>
+    <div class="portfolio-grid" id="portfolio-grid" aria-live="polite"></div>
+  </main>
   <footer class="footer">
-            <div class="social">
-                <a href="https://www.instagram.com/rsj_ctierney">
-                    <img src="images/bx-instagram.svg" alt="Instagram">
-                </a>
-                <a href="https://www.linkedin.com/in/cedar-tierney-rsj/">
-                    <img src="images/bx-linkedin.svg" alt="LinkedIn">
-                </a>
-                <a href="https://github.com/velvethyacinth">
-                    <img src="images/bx-github.svg" alt="GitHub">
-                </a>
-            </div>
-
-            <ul class="list">
-                <li>
-                    <a href="aboutme.html">About</a>
-                </li>
-                <li>
-                    <a href="portfolio.html">Portfolio</a>
-                </li>
-                <li>
-                    <a href="contact.html">Contact</a>
-                </li>
-                  <li>
-                    <a href="resume.html">Resume</a>
-                </li>
-            </ul>
-      <p class="copyright">© 2026 Cedar Tierney | All Rights Reserved</p>
-    </footer>
-    
-  </body>
+    <div class="social">
+      <a href="https://www.instagram.com/rsj_ctierney" aria-label="Instagram"><img src="images/bx-instagram.svg" alt=""></a>
+      <a href="https://www.linkedin.com/in/cedar-tierney-rsj/" aria-label="LinkedIn"><img src="images/bx-linkedin.svg" alt=""></a>
+      <a href="https://github.com/velvethyacinth" aria-label="GitHub"><img src="images/bx-github.svg" alt=""></a>
+    </div>
+    <ul class="list"><li><a href="aboutme.html">About</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="contact.html">Contact</a></li><li><a href="resume.html">Resume</a></li></ul>
+    <p class="copyright">© 2026 Cedar Tierney | All Rights Reserved</p>
+  </footer>
+</body>
 </html>

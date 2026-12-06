@@ -1,77 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=IBM+Plex+Sans+Thai+Looped:wght@400;500;700&display=swap" rel="stylesheet">
-    <title>Cedar Tierney's Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-</head>        
-        <body>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Cedar Tierney</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=IBM+Plex+Sans+Thai+Looped:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+  <nav aria-label="Main navigation">
+    <a href="index.html" class="nav-brand"><img src="images/logo.png" alt="Cedar Tierney"></a>
+    <ul>
+      <li><a href="index.html#about">Home</a></li>
+      <li><a href="aboutme.html">About</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
 
-             <nav aria-label="Main navigation">
-        <a href="index.html" class="nav-brand">
-            <img src="images/logo.png" alt="Cedar Tierney">
-        </a>
-        <ul>
-            <li><a href="#about">Home</a></li>
-            <li><a href="aboutme.html">About</a></li>
-            <li><a href="portfolio.html">Portfolio</a></li>
-            <li><a href="resume.html">Resume</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
+  <main>
+    <section id="contact" class="contact-form">
+      <h1 class="contact-me">Contact <span>Me</span></h1>
+      <form action="#" method="post">
+        <div class="input-box">
+          <label class="visually-hidden" for="full-name">Full Name</label>
+          <input id="full-name" name="name" type="text" placeholder="Full Name" autocomplete="name" required>
+          <label class="visually-hidden" for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="Email" autocomplete="email" required>
+        </div>
+        <div class="input-box">
+          <label class="visually-hidden" for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" placeholder="Subject">
+        </div>
+        <label class="visually-hidden" for="message">Your Message</label>
+        <textarea name="message" id="message" rows="7" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn-6">Send</button>
+      </form>
+    </section>
+  </main>
 
-                <!--contact me section + form-->
-
-        <section id="contact" class="contact-form">
-            <h2 class="contact-me">Contact <span>Me</span></h2>
-            <form action="#">
-                <div class="input-box">
-                    <input type="text" placeholder="Full Name">
-                    <input type="email" placeholder="Email">
-                </div>
-                <div class="input-box">
-                    <input type="text" placeholder="Subject">
-                </div>
-                <textarea name="message" id="message" cols="30" rows="10" placeholder="Your Message"></textarea>
-                <input type="submit" value="Send" class="btn-6">
-            </form>
-        </section>
-
-            <!--footer section-->
-
-        <footer class="footer">
-            <div class="social">
-                <a href="https://www.instagram.com/rsj_ctierney">
-                    <img src="images/bx-instagram.svg" alt="Instagram">
-                </a>
-                <a href="https://www.linkedin.com/in/cedar-tierney-rsj/">
-                    <img src="images/bx-linkedin.svg" alt="LinkedIn">
-                </a>
-                <a href="https://github.com/velvethyacinth">
-                    <img src="images/bx-github.svg" alt="GitHub">
-                </a>
-            </div>
-
-            <ul class="list">
-                <li>
-                    <a href="aboutme.html">About</a>
-                </li>
-                <li>
-                    <a href="portfolio.html">Portfolio</a>
-                </li>
-                <li>
-                    <a href="contact.html">Contact</a>
-                </li>
-                  <li>
-                    <a href="resume.html">Resume</a>
-                </li>
-            </ul>
-
-            <p class="copyright">@ 2026 Cedar Tierney | All Rights Reserved</p>
-        </footer>
-
-        </body>        
+  <footer class="footer">
+    <div class="social">
+      <a href="https://www.instagram.com/rsj_ctierney" aria-label="Instagram"><img src="images/bx-instagram.svg" alt=""></a>
+      <a href="https://www.linkedin.com/in/cedar-tierney-rsj/" aria-label="LinkedIn"><img src="images/bx-linkedin.svg" alt=""></a>
+      <a href="https://github.com/velvethyacinth" aria-label="GitHub"><img src="images/bx-github.svg" alt=""></a>
+    </div>
+    <ul class="list"><li><a href="aboutme.html">About</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="contact.html">Contact</a></li><li><a href="resume.html">Resume</a></li></ul>
+    <p class="copyright">@ 2026 Cedar Tierney | All Rights Reserved</p>
+  </footer>
+  <script src="index.js"></script>
+</body>
+</html>

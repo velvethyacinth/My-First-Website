@@ -1,168 +1,93 @@
-<!DOCTYPE html> 
-<html>
-  <head>
-    <title>About Me</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=IBM+Plex+Sans+Thai+Looped:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
-    
-     <nav aria-label="Main navigation">
-        <a href="index.html" class="nav-brand">
-            <img src="images/logo.png" alt="Cedar Tierney">
-        </a>
-        <ul>
-            <li><a href="#about">Home</a></li>
-            <li><a href="aboutme.html">About</a></li>
-            <li><a href="portfolio.html">Portfolio</a></li>
-            <li><a href="resume.html">Resume</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | Cedar Tierney</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=IBM+Plex+Sans+Thai+Looped:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+  <nav aria-label="Main navigation">
+    <a href="index.html" class="nav-brand"><img src="images/logo.png" alt="Cedar Tierney"></a>
+    <ul>
+      <li><a href="index.html#about">Home</a></li>
+      <li><a href="aboutme.html" aria-current="page">About</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
 
- <h1 class="mobile-center-heading">Hey, <span> Glad <span> You're <span> Here!</span></h1>
+  <main>
+    <h1 class="mobile-center-heading">Hey, <span>Glad You're Here!</span></h1>
+    <div class="about-content">
+      <div class="about-profile-image-box">
+        <img src="images/profile-about-me.PNG" alt="Cedar Tierney">
+      </div>
+      <p>
+        My name is Cedar, I am 20 years old (21 in two months), and I live in Reno, NV.
+        I moved here ten years ago with my family, and plan to relocate after college.
+        I am finishing up my last year at the University of Nevada, Reno, where I'll be
+        graduating with a Bachelor of Arts in Journalism. In my spare time, you'll find
+        me taking care of my betta fish Vogue, cooking something new, and travelling
+        whenever I can!
+      </p>
+    </div>
 
-<div class="about-content">
-  <div class="about-profile-image-box">
-    <img src="images/profile-about-me.PNG" alt="Cedar">
-  </div>
+    <section class="timeline-section" aria-labelledby="timeline-title">
+      <h2 id="timeline-title" class="mobile-center-heading">Career Development</h2>
+      <div class="timeline-items">
+        <article class="timeline-item">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-date">Aug. 2023</div>
+          <div class="timeline-content"><h3>Truckee Meadows Community College</h3><p>I started attending TMCC in the fall of 2023. In fall 2024, I graduated with an Associate of Arts in Psychology. I have also worked for TMCC for nearly 3 years.</p></div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-date">Aug. 2024</div>
+          <div class="timeline-content"><h3>Peer Mentor</h3><p>I worked for TMCC's Disability Resource Center.</p></div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-date">Jan. 2025</div>
+          <div class="timeline-content"><h3>University of Nevada, Reno</h3><p>After graduating from TMCC, I transferred to UNR.</p></div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-date">May 2025</div>
+          <div class="timeline-content"><h3>Lead Peer Mentor</h3><p>I was promoted to Lead Peer Mentor. I then overlooked the Peer Mentor program, assisted the Counseling Center, and facilitated deliveries for the Wizard's Warehouse, a food pantry for student, staff, and faculty.</p></div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-date">Jun. 2026</div>
+          <div class="timeline-content"><h3>Executive Editor</h3><p>I was selected as the Executive Editor for Brushfire Literature and Arts Journal.</p></div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-date">Jul. 2026</div>
+          <div class="timeline-content"><h3>Event Planner</h3><p>I began working as the Event Planner for TMCC's Student Activities and Leadership Office.</p></div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-date">Aug. 2026</div>
+          <div class="timeline-content"><h3>Graphic Designer</h3><p>I enrolled in a practicum experience with Claudia Cruz, serving as the Graphic Designer Intern for Noticiero Móvil.</p></div>
+        </article>
+      </div>
+    </section>
+  </main>
 
-  <p>
-    My name is Cedar, I am 20 years old (21 in two months), and I live in Reno, NV.
-    I moved here ten years ago with my family, and plan to relocate after college.
-    I am finishing up my last year at the University of Nevada, Reno, where I'll be
-    graduating with a Bachelor of Arts in Journalism. In my spare time, you'll find
-    me taking care of my betta fish Vogue, cooking something new, and travelling 
-    whenever I can!
-  </p>
-</div>
-
- <section class= "timeline">
-   <h1 class= "timeline-header">Career Development</h1>  
-
-   <div class= "timeline-items">
-     
-     <div class= "timeline-item">
-
-       <div class= "timeline-dot"></div>  
-       <div class= "timeline-date">Aug. 2023</div>  
-       <div class= "timeline-content">
-
-         <h3>Truckee Meadows Community College</h3>
-         <p>I started attending TMCC in the fall of 2023. In fall 2024,
-         I graduated with an Associate of Arts in Psychology. I have 
-         also worked for TMCC for nearly 3 years.</p>  
-       </div>  
-     </div>  
-     
-     <div class= "timeline-item">
-
-       <div class= "timeline-dot"></div>  
-       <div class= "timeline-date">Aug. 2024</div>  
-       <div class= "timeline-content">
-
-         <h3>Peer Mentor</h3>
-         <p>I worked for TMCC's Disability Resource Center.</p>  
-       </div>
-     </div>
-
-     <div class= "timeline-item">
-
-       <div class= "timeline-dot"></div>  
-       <div class= "timeline-date">Jan. 2025</div>  
-       <div class= "timeline-content">
-
-         <h3>University of Nevada, Reno</h3>
-         <p>After graduating from TMCC, I transferred to UNR.</p>  
-       </div>
-     </div>
-
-     <div class= "timeline-item">
-
-       <div class= "timeline-dot"></div>  
-       <div class= "timeline-date">May 2025</div>  
-       <div class= "timeline-content">
-
-         <h3>Lead Peer Mentor</h3>
-         <p>I was promoted to Lead Peer Mentor. I then overlooked the 
-         Peer Mentor program, assisted the Counseling Center, and 
-         facilitated deliveries for the Wizard's Warehouse,
-         a food pantry for student, staff, and faculty.</p>  
-       </div>
-     </div>
-
-       <div class= "timeline-item">
-
-       <div class= "timeline-dot"></div>  
-       <div class= "timeline-date">Jun. 2026</div>  
-       <div class= "timeline-content">
-
-         <h3>Executive Editor</h3>
-         <p>I was selected as the Executive Editor for
-           Brushfire Literature and Arts Journal.</p>  
-       </div>
-     </div>
-
-      <div class= "timeline-item">
-
-       <div class= "timeline-dot"></div>  
-       <div class= "timeline-date">Jul. 2026</div>  
-       <div class= "timeline-content">
-
-         <h3>Event Planner</h3>
-         <p>I began working as the Event Planner for TMCC's 
-           Student Activities and Leadership Office.</p>  
-       </div>
-     </div>
-
-       <div class= "timeline-item">
-
-       <div class= "timeline-dot"></div>  
-       <div class= "timeline-date">Aug. 2026</div>  
-       <div class= "timeline-content">
-
-         <h3>Graphic Designer</h3>
-         <p>I enrolled in a practicum experience with Claudia Cruz, 
-         serving as the Graphic Designer Intern for Noticiero Móvil.</p>  
-       </div>
-     </div>
-   </div>  
-
- </section>  
-
-     <footer class="footer">
-            <div class="social">
-                <a href="https://www.instagram.com/rsj_ctierney">
-                    <img src="images/bx-instagram.svg" alt="Instagram">
-                </a>
-                <a href="https://www.linkedin.com/in/cedar-tierney-rsj/">
-                    <img src="images/bx-linkedin.svg" alt="LinkedIn">
-                </a>
-                <a href="https://github.com/velvethyacinth">
-                    <img src="images/bx-github.svg" alt="GitHub">
-                </a>
-            </div>
-
-            <ul class="list">
-                <li>
-                    <a href="aboutme.html">About</a>
-                </li>
-                <li>
-                    <a href="portfolio.html">Portfolio</a>
-                </li>
-                <li>
-                    <a href="contact.html">Contact</a>
-                </li>
-                  <li>
-                    <a href="resume.html">Resume</a>
-                </li>
-            </ul>
-
-            <p class="copyright">@ 2026 Cedar Tierney | All Rights Reserved</p>
-        </footer>
-   
-  </body>
+  <footer class="footer">
+    <div class="social">
+      <a href="https://www.instagram.com/rsj_ctierney" aria-label="Instagram"><img src="images/bx-instagram.svg" alt=""></a>
+      <a href="https://www.linkedin.com/in/cedar-tierney-rsj/" aria-label="LinkedIn"><img src="images/bx-linkedin.svg" alt=""></a>
+      <a href="https://github.com/velvethyacinth" aria-label="GitHub"><img src="images/bx-github.svg" alt=""></a>
+    </div>
+    <ul class="list"><li><a href="aboutme.html">About</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="contact.html">Contact</a></li><li><a href="resume.html">Resume</a></li></ul>
+    <p class="copyright">@ 2026 Cedar Tierney | All Rights Reserved</p>
+  </footer>
+</body>
 </html>
-

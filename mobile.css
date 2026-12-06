@@ -1,0 +1,394 @@
+/* Mobile-first responsive overrides shared by the site pages. */
+:root {
+  --mobile-gutter: clamp(1rem, 5vw, 2rem);
+  --tap-size: 44px;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  width: min(100% - 2 * var(--mobile-gutter), 80rem);
+  margin: 0 auto;
+  padding: 0;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+h1 {
+  font-size: clamp(2.25rem, 8vw, 3.75rem);
+  line-height: 1.08;
+  overflow-wrap: anywhere;
+}
+
+p {
+  line-height: 1.65;
+}
+
+a,
+button,
+input,
+textarea,
+select {
+  touch-action: manipulation;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid #ACBFA4;
+  outline-offset: 3px;
+}
+
+nav {
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  margin: 0 0 1.5rem;
+}
+
+.nav-brand {
+  padding: 0.5rem;
+}
+
+.nav-brand img {
+  width: clamp(3.5rem, 12vw, 6rem);
+  height: auto;
+  aspect-ratio: 1;
+}
+
+nav ul {
+  flex: 1 1 28rem;
+  justify-content: flex-end;
+  gap: 0.125rem;
+}
+
+nav a:link,
+nav a:visited {
+  min-height: var(--tap-size);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem clamp(0.5rem, 1.5vw, 1rem);
+}
+
+.about-sec {
+  min-height: min(76svh, 52rem);
+  display: flex;
+  align-items: center;
+  padding-block: clamp(2rem, 8vh, 5rem);
+}
+
+.about-copy {
+  width: min(100%, 48rem);
+  gap: 1.25rem;
+}
+
+.about-copy p {
+  max-width: 42rem;
+}
+
+.about-sec .btn-box {
+  gap: 0.75rem;
+}
+
+.about-sec .btn-1,
+.about-sec .btn-2,
+.projects-card a,
+.btn-6 {
+  min-height: var(--tap-size);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.projects-grid,
+.portfolio-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+}
+
+.projects-card {
+  padding: clamp(1.25rem, 4vw, 2rem);
+}
+
+.portfolio-filters {
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.portfolio-filters button {
+  min-height: var(--tap-size);
+  padding-inline: 1rem;
+}
+
+.about-content {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+}
+
+.about-profile-image-box img {
+  height: auto;
+  max-height: 38rem;
+}
+
+.timeline,
+.timeline-section {
+  padding: clamp(2rem, 7vw, 5rem) 0.5rem;
+}
+
+.timeline-items {
+  display: block;
+  padding-left: 1.5rem;
+}
+
+.timeline-items::before {
+  left: 0.4rem;
+}
+
+.timeline-item:nth-child(odd),
+.timeline-item:nth-child(even) {
+  padding: 0 0 0 1rem;
+  text-align: left;
+}
+
+.timeline-dot {
+  left: -1.5rem;
+}
+
+.timeline-content {
+  padding: clamp(1rem, 4vw, 1.75rem);
+}
+
+.contact-form {
+  width: min(100%, 50rem);
+  margin-inline: auto;
+}
+
+.contact-form form .input-box {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0 1rem;
+}
+
+.contact-form form .input-box input,
+.contact-form form textarea {
+  min-width: 0;
+  min-height: var(--tap-size);
+  padding: 1rem;
+  font-size: 16px;
+}
+
+.contact-form form textarea {
+  min-height: 10rem;
+}
+
+.footer {
+  padding: 2rem 0;
+}
+
+.footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem;
+}
+
+.footer ul li {
+  padding: 0 0.5rem;
+}
+
+.footer ul li a {
+  display: inline-flex;
+  min-height: var(--tap-size);
+  align-items: center;
+}
+
+@media (max-width: 760px) {
+  body {
+    width: auto;
+    margin: 0;
+    padding-inline: max(1rem, env(safe-area-inset-left));
+    padding-right: max(1rem, env(safe-area-inset-right));
+  }
+
+  nav {
+    justify-content: center;
+    margin-bottom: 0.75rem;
+  }
+
+  .nav-brand {
+    margin: 0 auto;
+  }
+
+  nav ul {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+
+  nav a:link,
+  nav a:visited {
+    padding-inline: clamp(0.45rem, 2.5vw, 0.85rem);
+    font-size: clamp(0.875rem, 3.4vw, 1rem);
+  }
+
+  .about-sec {
+    min-height: auto;
+    padding-block: clamp(2rem, 9vh, 4rem);
+  }
+
+  .mobile-center-heading {
+    padding-inline: 0;
+    font-size: clamp(2.25rem, 10vw, 3.5rem);
+    text-align: center;
+  }
+
+  .about-copy {
+    align-items: stretch;
+  }
+
+  .about-copy p {
+    font-size: 1rem;
+  }
+
+  .about-sec .btn-box {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-sec .btn-1,
+  .about-sec .btn-2 {
+    padding-inline: 0.75rem;
+    text-align: center;
+    font-size: 1rem;
+  }
+
+  .featured-work h2,
+  .contact-form h2 {
+    font-size: clamp(1.75rem, 7vw, 2.25rem);
+  }
+
+  .projects-grid,
+  .portfolio-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .about-content {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  .about-profile-image-box,
+  .about-content > p {
+    grid-column: 1;
+    margin-bottom: 0;
+  }
+
+  .about-profile-image-box img {
+    width: min(100%, 34rem);
+    max-height: 70svh;
+    margin-inline: auto;
+    object-fit: cover;
+  }
+
+  .about-content > p {
+    font-size: clamp(1rem, 4.5vw, 1.25rem);
+  }
+
+  .timeline-items {
+    padding-left: 1.25rem;
+  }
+
+  .timeline-item:nth-child(odd),
+  .timeline-item:nth-child(even) {
+    padding-left: 0.75rem;
+  }
+
+  .timeline-dot {
+    left: -1.25rem;
+  }
+
+  .contact-form form .input-box {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .portfolio-collection {
+    padding: 2rem 1rem;
+  }
+
+  .footer .copyright {
+    line-height: 1.5;
+  }
+
+  .title-block {
+    align-items: flex-start;
+  }
+
+  .title-block__main,
+  .section__body,
+  .summary {
+    flex-basis: 100%;
+  }
+
+  .contact-row {
+    gap: 0.25rem 1rem;
+    font-size: 1rem;
+  }
+
+  .entry {
+    gap: 0.5rem;
+    padding-block: 1.5rem;
+  }
+
+  .entry__date,
+  .skill-group__name {
+    flex-basis: 100%;
+  }
+
+  .entry__title {
+    font-size: clamp(1.35rem, 6vw, 1.75rem);
+  }
+
+  .closing {
+    border-radius: 1.5rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .about-sec .btn-box {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  nav a:link,
+  nav a:visited {
+    padding-inline: 0.4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
