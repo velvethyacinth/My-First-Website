@@ -248,8 +248,8 @@ p {
   font-family: "IBM Plex Sans Thai Looped", sans-serif;
   font-weight: 300;
   font-size: 18px;
-  color: #292c35;
-  background: #f2e9d8;
+  color: #262626;
+  background: #ffffff;
   border-radius: .8rem;
   margin: 1rem 0;
   resize: none;
@@ -563,7 +563,7 @@ p {
 /*career timeline for aboutme.html*/
 
 .timeline-section {
-  background: #292c35;
+  background: #262626;
   padding: 100px 15px;
 }
 
@@ -584,7 +584,7 @@ p {
   position: absolute;
   width: 5px;
   height: 100%;
-  background-color: #292c35;
+  background-color: #262626;
   left: calc(50% - 1px);
 }
 
@@ -610,7 +610,7 @@ p {
 .timeline-dot {
   height: 21px;
   width: 21px;
-  background-color: #667c66;
+  background-color: #ACBFA4;
   position: absolute;
   left: calc(50% - 8px);
   border-radius: 50%;
@@ -620,13 +620,13 @@ p {
 .timeline-date {
   font-size: 20px;
   font-weight: 700;
-  color: #f2e9d8;
+  color: #ffffff;
   margin: 6px 0 15px;
 }
 
 .timeline-content {
-  background-color: #f2e9d8;
-  border: 2px solid #e47b5e;
+  background-color: #ffffff;
+  border: 2px solid #ACBFA4;
   padding: 30px;
   margin-bottom: 2em;
   border-radius: 1em;
@@ -640,14 +640,14 @@ p {
 
 .timeline-content h3 {
   font-size: 20px;
-  color: #e47b5e;
+  color: #262626;
   margin: 0 0 10px;
   text-transform: capitalize;
   font-weight: 700;
 }
 
 .timeline-content p {
-  color: #292c35;
+  color: #262626;
   font-size: 16px;
   font-weight: 500;
   line-height: 22px;
