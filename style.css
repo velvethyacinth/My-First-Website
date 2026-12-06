@@ -245,6 +245,8 @@ p {
 .contact-form form textarea {
   width: 100%;
   padding: 1.5em;
+  font-family: "IBM Plex Sans Thai Looped", sans-serif;
+  font-weight: 300;
   font-size: 18px;
   color: #292c35;
   background: #f2e9d8;
