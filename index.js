@@ -14,9 +14,9 @@ const projects = [
   { title: "Noticiero Móvil Zine Cover", category: "Design", description: "Add a short description of this project.", image: "", link: "#" },
   { title: "Personal Portfolio: JOUR 452", category: "Website", description: "Add a short description of this project.", image: "", link: "#" },
   { title: "Brushfire Poetry Night", category: "Event Planning", description: "Add a short description of this project.", image: "", link: "#" },
-  { title: "Noticiero Móvil Brand Identity", category: "Design", description: "Add a short description of this project.", image: "", link: "#" },
-  { title: "CustomsByAlo E-Commerce Store", category: "Website", description: "Add a short description of this project.", image: "", link: "#" },
-  { title: "SGA Cars N' Coffee", category: "Event Planning", description: "Add a short description of this project.", image: "", link: "#" }
+  { title: "Noticiero Móvil T-Shirt Design", category: "Design", description: "Add a short description of this project.", image: "", link: "#" },
+  { title: "Science Explainer: Piano and the Brain", category: "Design", description: "Add a short description of this project.", image: "", link: "#" },
+  { title: "SGA Fall Fest", category: "Event Planning", description: "Add a short description of this project.", image: "", link: "#" }
 ];
 
 const grid = document.getElementById("portfolio-grid");
