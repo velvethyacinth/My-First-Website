@@ -1,5 +1,5 @@
 // Contact form feedback (the demo form does not send data to a server).
-const form = document.querySelector(".contact-form form");
+const form = document.querySelector(".contact-form");
 
 if (form) {
   form.addEventListener("submit", (event) => {
