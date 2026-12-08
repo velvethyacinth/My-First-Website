@@ -655,9 +655,6 @@ p {
 
 /*resume.html styling*/
 
-/* Résumé page styles
-   Palette: #262626 (ink), #ACBFA4 (sage), #E2E8CE (cream) */
-
 :root {
   --ink: #262626;
   --sage: #ACBFA4;
@@ -740,7 +737,7 @@ a { color: inherit; }
 /* Closing block */
 .closing-wrap { padding: 0 var(--gutter) clamp(64px, 9vw, 128px); }
 .closing { background: var(--sage); color: var(--ink); border-radius: 40px; padding: clamp(32px, 6vw, 72px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px 48px; }
-.closing h2 { flex: 1 1 380px; margin: 0; font-size: clamp(36px, 5vw, 64px); line-height: 1; letter-spacing: -.04em; }
+.closing h2 { flex: 1 1 380px; margin: 0; color: 262626; font-size: clamp(36px, 5vw, 64px); line-height: 1; letter-spacing: -.04em; }
 
 /* Print: dark text on white, no nav or buttons */
 @media print {
