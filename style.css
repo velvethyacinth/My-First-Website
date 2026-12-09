@@ -790,14 +790,14 @@ nav a:visited {
 nav a:hover,
 nav a:active {
   color: #ffffff;
-  filter: drop-shadow(0 0 10px #ACBFA4);
+  filter: drop-shadow(0 0 10px #000000);
   background-color: transparent;
   text-decoration: none;
 }
 
 .nav-brand img {
   display: block;
-  filter: drop-shadow(0 0 10px #6A89A7);
+  filter: drop-shadow(0 0 10px #000000);
   width: 96px;
   height: 96px;
   object-fit: contain;
