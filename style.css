@@ -789,7 +789,8 @@ nav a:visited {
 
 nav a:hover,
 nav a:active {
-  color: #262626;
+  color: #ffffff;
+  filter: drop-shadow(0 0 8px #ACBFA4);
   background-color: transparent;
   text-decoration: none;
 }
