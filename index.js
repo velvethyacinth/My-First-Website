@@ -11,12 +11,12 @@ if (form) {
 
 // Portfolio project filters are only initialized on the portfolio page.
 const projects = [
-  { title: "Noticiero Móvil Zine Cover", category: "Design", description: "Add a short description of this project.", image: "", link: "#" },
-  { title: "Personal Portfolio: JOUR 452", category: "Website", description: "Add a short description of this project.", image: "", link: "#" },
+  { title: "Noticiero Móvil Zine Cover", category: "Design", description: "Designed a bold magazine cover combining eye-catching visuals, balanced typography, and branding colors to engage targeted audiences.", image: "", link: "#" },
+  { title: "Personal Portfolio: JOUR 452", category: "Website", description: "Crafted a three-month portfolio website using JavaScript, HTML, and CSS with my personal brand identity.", image: "", link: "#" },
   { title: "Brushfire Poetry Night", category: "Event Planning", description: "Add a short description of this project.", image: "", link: "#" },
   { title: "Noticiero Móvil T-Shirt Design", category: "Design", description: "Add a short description of this project.", image: "", link: "#" },
   { title: "Science Explainer: Piano and the Brain", category: "Design", description: "Add a short description of this project.", image: "", link: "#" },
-  { title: "SGA Fall Fest", category: "Event Planning", description: "Add a short description of this project.", image: "", link: "#" }
+  { title: "SGA Fall Fest", category: "Event Planning", description: "Executed a fall-themed event for students with 150+ attendants.", image: "", link: "#" }
 ];
 
 const grid = document.getElementById("portfolio-grid");
