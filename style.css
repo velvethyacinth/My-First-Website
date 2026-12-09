@@ -796,6 +796,7 @@ nav a:active {
 
 .nav-brand img {
   display: block;
+  filter: drop-shadow(0 0 8px #ffffff);
   width: 96px;
   height: 96px;
   object-fit: contain;
