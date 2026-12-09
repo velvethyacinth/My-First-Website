@@ -13,9 +13,9 @@ if (form) {
 const projects = [
   { title: "Noticiero Móvil Zine Cover", category: "Design", description: "Designed a bold magazine cover combining eye-catching visuals, balanced typography, and branding colors to engage targeted audiences.", image: "", link: "#" },
   { title: "Personal Portfolio: JOUR 452", category: "Website", description: "Crafted a three-month portfolio website using JavaScript, HTML, and CSS with my personal brand identity.", image: "", link: "#" },
-  { title: "Brushfire Poetry Night", category: "Event Planning", description: "Add a short description of this project.", image: "", link: "#" },
-  { title: "Noticiero Móvil T-Shirt Design", category: "Design", description: "Add a short description of this project.", image: "", link: "#" },
-  { title: "Science Explainer: Piano and the Brain", category: "Design", description: "Add a short description of this project.", image: "", link: "#" },
+  { title: "Brushfire Poetry Night", category: "Event Planning", description: "A collection of four monthly poetry reading events I have hosted.", image: "", link: "#" },
+  { title: "Noticiero Móvil T-Shirt Design", category: "Design", description: "A full presentation and mockup demostration of two proposed designs for t-shirts and other merchandise.", image: "", link: "#" },
+  { title: "Science Explainer: Piano and the Brain", category: "Design", description: "A multimedia project with intergrated design, audio, and animation explaining the science behind playing piano.", image: "", link: "#" },
   { title: "SGA Fall Fest", category: "Event Planning", description: "Executed a fall-themed event for students with 150+ attendants.", image: "", link: "#" }
 ];
 
