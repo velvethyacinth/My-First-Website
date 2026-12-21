@@ -12,7 +12,7 @@ if (form) {
 // Portfolio project filters are only initialized on the portfolio page.
 const projects = [
   { title: "Noticiero Móvil Zine Cover", category: "Design", description: "I designed a bold magazine cover, balancing visuals, type, and brand colors to reach its audience.", image: "images/zine-cover.svg", link: "#" },
-  { title: "Personal Portfolio: JOUR 452", category: "Website", description: "Over three months, I built a portfolio site around my personal brand with HTML, CSS, and JavaScript.", image: "", link: "#" },
+  { title: "Personal Portfolio: JOUR 452", category: "Website", description: "Over three months, I built a portfolio site around my personal brand with HTML, CSS, and JavaScript.", image: "images/portfolio.svg", link: "#" },
   { title: "Brushfire Poetry Night", category: "Event Planning", description: "Four monthly poetry readings that I hosted.", image: "images/poetry-night.svg", link: "#" },
   { title: "Noticiero Móvil T-Shirt Design", category: "Design", description: "Mockups of two designs I proposed for T-shirts and other merchandise.", image: "images/tshirt-design.svg", link: "#" },
   { title: "Science Explainer: Piano and the Brain", category: "Design", description: "A multimedia piece using design, audio, and animation to explain the science of playing piano.", image: "", link: "#" },
