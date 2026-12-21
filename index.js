@@ -15,7 +15,7 @@ const projects = [
   { title: "Personal Portfolio: JOUR 452", category: "Website", description: "Over three months, I built a portfolio site around my personal brand with HTML, CSS, and JavaScript.", image: "images/portfolio.svg", link: "#" },
   { title: "Brushfire Poetry Night", category: "Event Planning", description: "Four monthly poetry readings that I hosted.", image: "images/poetry-night.svg", link: "#" },
   { title: "Noticiero Móvil T-Shirt Design", category: "Design", description: "Mockups of two designs I proposed for T-shirts and other merchandise.", image: "images/tshirt-design.svg", link: "#" },
-  { title: "Science Explainer: Piano and the Brain", category: "Design", description: "A multimedia piece using design, audio, and animation to explain the science of playing piano.", image: "", link: "#" },
+  { title: "Science Explainer: Piano and the Brain", category: "Design", description: "A multimedia piece using design, audio, and animation to explain the science of playing piano.", image: "images/science-exp.svg", link: "#" },
   { title: "SGA Fall Fest", category: "Event Planning", description: "I put on a fall-themed student event with 150+ attendees.", image: "images/fall-fest.svg", link: "#" }
 ];
 
