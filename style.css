@@ -714,7 +714,7 @@ nav a:active {
   padding: 2rem 0 0; /* no bottom padding, so it ends with the grid */
   background:
     /* brighter spot behind the title */
-    radial-gradient(50% 7rem at 50% 7rem, rgba(172, 191, 164, 0.22), transparent 100%),
+    radial-gradient(50% 7rem at 50% 7rem, rgba(172, 191, 164, 0.5), transparent 100%),
     /* faint wash behind everything */
-    radial-gradient(closest-side, rgba(172, 191, 164, 0.16), transparent 100%);
+    radial-gradient(closest-side, rgba(172, 191, 164, 0.3), transparent 100%);
 }
