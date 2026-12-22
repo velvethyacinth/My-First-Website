@@ -1,3 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Karla:wght@400;600&display=swap");
+
+:root {
+  --charcoal: #262626;
+  --ink: #262626;
+  --sage: #ACBFA4;
+  --mist: #E2E8CE;
+  --cream: #E2E8CE;
+  --sage-soft: rgba(172, 191, 164, 0.5);
+  --cream-soft: rgba(226, 232, 206, 0.35);
+  --gutter: clamp(16px, 6vw, 96px);
+  --display: "Cal Sans", "Cormorant Garamond", "Inter", system-ui, sans-serif;
+  --body-font: "IBM Plex Sans Thai Looped", "Inter", system-ui, sans-serif;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -7,9 +22,9 @@ html {
 }
 
 body {
-  font-family: "IBM Plex Sans Thai Looped", sans-serif;
+  font-family: var(--body-font);
   font-weight: 400;
-  margin: 20px;
+  margin: 0;
   font-style: normal;
 }
 
@@ -74,7 +89,6 @@ p {
 .hero {
   width: 100%;
   height: 100vh;
-  background-image: linear-gradient;
   position: relative;
   padding: 0 5%;
   display: flex;
@@ -141,6 +155,15 @@ p {
   background-color: #ACBFA4;
 }
 
+.btn-1:focus-visible,
+.btn-2:focus-visible,
+.btn-6:focus-visible,
+nav a:focus-visible,
+.footer a:focus-visible {
+  outline: 3px solid var(--sage);
+  outline-offset: 3px;
+}
+
 .about-sec .btn-2 {
   padding: 15px 28px;
   background-color: #ffffff;
@@ -190,14 +213,22 @@ p {
 .contact-form form textarea {
   width: 100%;
   padding: 1.5em;
-  font-family: "IBM Plex Sans Thai Looped", sans-serif;
+  font-family: var(--body-font);
   font-weight: 300;
   font-size: 18px;
   color: #262626;
   background: #ffffff;
+  border: 2px solid transparent;
   border-radius: .8rem;
   margin: 1rem 0;
   resize: none;
+}
+
+.contact-form form .input-box input:focus,
+.contact-form form textarea:focus {
+  border-color: var(--sage);
+  outline: 3px solid rgba(172, 191, 164, 0.35);
+  outline-offset: 2px;
 }
 
 .btn-6 {
@@ -326,54 +357,55 @@ p {
   }
 }
 
-/*grid display of all projects on portfolio.html*/
+/* Portfolio grid */
+body.portfolio-page main {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 2rem 0 4rem;
+}
 
-/* Portfolio grid. Link this in portfolio.html only, after mobile.css. */
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Karla:wght@400;600&display=swap");
-
-:root { --charcoal: #262626; --sage: #acbfa4; --mist: #e2e8ce; }
-
-main { max-width: 1020px; margin: 0 auto; padding: 2rem 0 4rem; }
-
-main h1 {
+body.portfolio-page main > h1,
+body.portfolio-page main section > h1 {
   margin: 0 0 0.5rem;
   text-align: center;
   font: 500 clamp(2.5rem, 6vw, 4rem) "Cormorant Garamond", serif;
   color: var(--mist);
 }
-main h1 span { font-style: italic; color: var(--sage); }
+body.portfolio-page main h1 span { font-style: italic; color: var(--sage); }
 
-main .portfolio-intro { text-align: center; line-height: 1.7; color: var(--sage); margin: 0 0 2rem; }
+body.portfolio-page main .portfolio-intro { text-align: center; line-height: 1.7; color: var(--sage); margin: 0 0 2rem; }
 
-main .portfolio-filters {
+body.portfolio-page main .portfolio-filters {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.25rem 1.75rem;
   margin-bottom: 3rem;
 }
-main .portfolio-filters button {
+body.portfolio-page main .portfolio-filters button {
   font: italic 500 1.25rem "Cormorant Garamond", serif;
   color: var(--mist);
   background: none;
   border: 0;
+  border-radius: 0;
   border-bottom: 1px solid transparent;
   padding: 0.5rem 0.1rem;
   cursor: pointer;
 }
-main .portfolio-filters button:hover { border-bottom-color: var(--sage); }
-main .portfolio-filters button[aria-pressed="true"] { color: var(--sage); border-bottom: 2px solid var(--sage); }
+body.portfolio-page main .portfolio-filters button:hover { border-bottom-color: var(--sage); }
+body.portfolio-page main .portfolio-filters button[aria-pressed="true"] { color: var(--sage); background: none; border-bottom: 2px solid var(--sage); }
 
-main .portfolio-filters button:focus-visible, main .portfolio-card a:focus-visible { outline: 2px solid var(--sage); outline-offset: 4px; }
+body.portfolio-page main .portfolio-filters button:focus-visible,
+body.portfolio-page main .portfolio-card a:focus-visible { outline: 2px solid var(--sage); outline-offset: 4px; }
 
 /* Cards: 300px photo plus a 10px mat on each side */
-main .portfolio-grid {
+body.portfolio-page main .portfolio-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 320px));
   justify-content: center;
   gap: 2.5rem 1.5rem;
 }
-main .portfolio-card {
+body.portfolio-page main .portfolio-card {
   box-sizing: border-box;
   padding: 10px 10px 1.25rem;
   background: var(--mist);
@@ -383,10 +415,10 @@ main .portfolio-card {
   animation: fade-in 0.8s ease both;
   transition: box-shadow 0.4s, transform 0.4s;
 }
-main .portfolio-card a { display: block; color: inherit; text-decoration: none; }
-main .portfolio-card:has(a):hover { transform: translateY(-4px); box-shadow: 0 0 55px rgba(172, 191, 164, 0.4); }
+body.portfolio-page main .portfolio-card a { display: block; height: auto; margin: 0; gap: 0; color: inherit; text-decoration: none; }
+body.portfolio-page main .portfolio-card:has(a):hover { transform: translateY(-4px); box-shadow: 0 0 55px rgba(172, 191, 164, 0.4); }
 
-main .portfolio-thumb {
+body.portfolio-page main .portfolio-thumb {
   width: 100%;
   max-width: 300px;
   aspect-ratio: 300 / 255;
@@ -394,31 +426,26 @@ main .portfolio-thumb {
   overflow: hidden;
   display: grid;
   place-items: center;
+  padding: 0;
+  border: 0;
   background: var(--sage);
+  color: var(--charcoal);
 }
-main .portfolio-thumb img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; }
-main .portfolio-thumb span { font: italic 500 1.3rem "Cormorant Garamond", serif; }
+body.portfolio-page main .portfolio-thumb img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; }
+body.portfolio-page main .portfolio-thumb span { font: italic 500 1.3rem "Cormorant Garamond", serif; }
 
-main .portfolio-category {
+body.portfolio-page main .portfolio-category {
   margin: 1rem 0.5rem 0.25rem;
   font: italic 500 1.1rem "Cormorant Garamond", serif;
+  color: var(--charcoal);
 }
-main .portfolio-card h3 { margin: 0 0.5rem 0.5rem; font: 600 1.5rem/1.2 "Cormorant Garamond", serif; }
-main .portfolio-card-meta { margin: 0 0.5rem; font-size: 0.95rem; line-height: 1.6; }
-
-/* Undo older portfolio styles in style.css */
-main .portfolio-card a { height: auto; margin: 0; gap: 0; }
-main .portfolio-thumb { padding: 0; border: 0; color: #262626; }
-main .portfolio-card:not(:has(a)):hover { transform: none; }
-main .portfolio-card h3 { color: #262626; }
-main .portfolio-category, main .portfolio-card-meta { color: #262626; }
+body.portfolio-page main .portfolio-card h3 { margin: 0 0.5rem 0.5rem; font: 600 1.5rem/1.2 "Cormorant Garamond", serif; color: var(--charcoal); }
+body.portfolio-page main .portfolio-card-meta { margin: 0 0.5rem; font-size: 0.95rem; line-height: 1.6; color: var(--charcoal); }
+body.portfolio-page main .portfolio-card:not(:has(a)):hover { transform: none; }
 
 @keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) {
-  main .portfolio-card { animation: none; transition: none; }
-}
-main .portfolio-filters button[aria-pressed="true"] { background: none; }
-main .portfolio-filters button { border-radius: 0; }
+  body.portfolio-page main .portfolio-card { animation: none; transition: none; }
 }
 
 /*photo for aboutme.html page*/
@@ -491,7 +518,7 @@ main .portfolio-filters button { border-radius: 0; }
   position: absolute;
   width: 5px;
   height: 100%;
-  background-color: #262626;
+  background-color: var(--sage);
   left: calc(50% - 1px);
 }
 
@@ -537,12 +564,7 @@ main .portfolio-filters button { border-radius: 0; }
   padding: 30px;
   margin-bottom: 2em;
   border-radius: 1em;
-  cursor: pointer;
   transition: 0.4s ease-in-out;
-}
-
-.timeline-content:hover {
-  transform: scale(1.05);
 }
 
 .timeline-content h3 {
@@ -562,18 +584,7 @@ main .portfolio-filters button { border-radius: 0; }
 
 /*resume.html styling*/
 
-:root {
-  --ink: #262626;
-  --sage: #ACBFA4;
-  --cream: #E2E8CE;
-  --sage-soft: rgba(172, 191, 164, 0.5);
-  --cream-soft: rgba(226, 232, 206, 0.35);
-  --gutter: clamp(16px, 6vw, 96px);
-  --display: 'Cal Sans', 'Inter', system-ui, sans-serif;
-}
-
-* { box-sizing: border-box; }
-body { margin: 0; background: var(--ink); color: var(--cream); font-family: 'Inter', system-ui, sans-serif; }
+body { margin: 0; background: var(--ink); color: var(--cream); font-family: var(--body-font); }
 a { color: inherit; }
 .page { max-width: 1440px; margin: 0 auto; }
 
@@ -646,13 +657,6 @@ a { color: inherit; }
 .closing { background: var(--sage); color: var(--ink); border-radius: 40px; padding: clamp(32px, 6vw, 72px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
 .closing h2 { flex: 1 1 380px; margin: 0; color: #262626; font-size: clamp(36px, 5vw, 64px); line-height: 1; letter-spacing: -.04em; }
 
-/* Print: dark text on white, no nav or buttons */
-@media print {
-  body, .page { background: #fff !important; color: #111 !important; }
-  .page * { color: #111 !important; border-color: #999 !important; }
-  .noprint { display: none !important; }
-}
-
 @media (prefers-reduced-motion: reduce) {
   .btn { transition: none; }
 }
@@ -721,7 +725,7 @@ html {
 }
 
 /* style.css gives body a solid color, which would hide the glow */
-body {
+body:not(.resume-page) {
     background: transparent;
 }
 .hero::after {
@@ -742,4 +746,61 @@ body {
             rgba(38, 38, 38, 0.6) 55%,
             #262626 100%
         );
+}
+
+@media (max-width: 767px) {
+  .timeline-items {
+    display: block;
+    padding-left: 1.5rem;
+  }
+
+  .timeline-items::before {
+    left: 0.5rem;
+  }
+
+  .timeline-item:nth-child(odd),
+  .timeline-item:nth-child(even) {
+    padding: 0 0 0 1rem;
+    text-align: left;
+  }
+
+  .timeline-dot {
+    left: -1.5rem;
+  }
+}
+
+@media print {
+  html,
+  body,
+  body .page {
+    background: #fff !important;
+    color: #111 !important;
+  }
+
+  body,
+  body * {
+    color: #111 !important;
+  }
+
+  nav,
+  .footer,
+  .noprint,
+  .portfolio-filters {
+    display: none !important;
+  }
+
+  main,
+  body.portfolio-page main {
+    max-width: none;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .section,
+  .entry,
+  .timeline-item,
+  .portfolio-card {
+    break-inside: avoid;
+  }
 }
