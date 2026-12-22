@@ -419,14 +419,6 @@ main .portfolio-category, main .portfolio-card-meta { color: #262626; }
 }
 main .portfolio-filters button[aria-pressed="true"] { background: none; }
 main .portfolio-filters button { border-radius: 0; }
-
-.home-layout .portfolio-collection {
-  padding: 2rem 0 0; /* no bottom padding, so it ends with the grid */
-  background:
-    /* brighter spot behind the title */
-    radial-gradient(50% 7rem at 50% 7rem, rgba(172, 191, 164, 0.22), transparent 100%),
-    /* faint wash behind everything */
-    radial-gradient(closest-side, rgba(172, 191, 164, 0.16), transparent 100%);
 }
 
 /*photo for aboutme.html page*/
@@ -716,4 +708,13 @@ nav a:active {
   width: 96px;
   height: 96px;
   object-fit: contain;
+}
+
+.home-layout .portfolio-collection {
+  padding: 2rem 0 0; /* no bottom padding, so it ends with the grid */
+  background:
+    /* brighter spot behind the title */
+    radial-gradient(50% 7rem at 50% 7rem, rgba(172, 191, 164, 0.22), transparent 100%),
+    /* faint wash behind everything */
+    radial-gradient(closest-side, rgba(172, 191, 164, 0.16), transparent 100%);
 }
