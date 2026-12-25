@@ -1,114 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=IBM+Plex+Sans+Thai+Looped:wght@400;500;700&display=swap" rel="stylesheet">
-    <title>Cedar Tierney's Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="mobile.css">
-<style>
-    .hero {
-        position: absolute;
-        inset: 0 0 auto;
-        height: 100vh;
-        z-index: 0;
-        overflow: hidden;
-        isolation: isolate;
-    }
-
-    .back-video {
-        position: absolute;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        z-index: 0;
-    }
-
-    nav,
-    .home-layout {
-        position: relative;
-        z-index: 1;
-    }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cedar Tierney | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body class="portfolio-page">
-
-<!--nav bar-->
-
-    <nav aria-label="Main navigation">
-        <a href="index.html" class="nav-brand">
-            <img src="images/logo.png" alt="Cedar Tierney">
-        </a>
-        <ul>
-            <li><a href="#about">Home</a></li>
-            <li><a href="aboutme.html">About</a></li>
-            <li><a href="portfolio.html">Portfolio</a></li>
-            <li><a href="resume.html">Resume</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
-
-<!--video background-->
-
-    <div class="hero">
-        <video class="back-video" autoplay loop muted plays-inline aria-hidden="true">
-            <source src="images/video.mp4" type="video/mp4">
-        </video>
+<body>
+  <header class="hero" id="home">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <div class="topbar" id="site-nav">
+      <nav class="links" aria-label="Main">
+        <a href="#home">Home</a><span aria-hidden="true">|</span>
+        <a href="#about" data-open="about">About</a><span aria-hidden="true">|</span>
+        <a href="#contact" data-open="contact">Contact</a>
+      </nav>
+      <button class="work-btn" type="button" data-open="contact">Work with me</button>
     </div>
+    <h1 class="name"><span class="first">Cedar</span><span class="dash">-</span><span class="last">Tierney</span></h1>
+  </header>
 
-<!--hero section-->
+  <main>
+    <section class="portfolio" aria-labelledby="portfolio-title">
+      <h2 id="portfolio-title">Portfolio Collection</h2>
+      <div class="grid">
+      <button class="card" type="button" aria-label="View project 1" data-title="Project 1">
+        <span class="polaroid"><img src="images/placeholder.svg" alt="Project 1 placeholder" loading="lazy"></span>
+      </button>
+      <button class="card" type="button" aria-label="View project 2" data-title="Project 2">
+        <span class="polaroid"><img src="images/placeholder.svg" alt="Project 2 placeholder" loading="lazy"></span>
+      </button>
+      <button class="card" type="button" aria-label="View project 3" data-title="Project 3">
+        <span class="polaroid"><img src="images/placeholder.svg" alt="Project 3 placeholder" loading="lazy"></span>
+      </button>
+      <button class="card" type="button" aria-label="View project 4" data-title="Project 4">
+        <span class="polaroid"><img src="images/placeholder.svg" alt="Project 4 placeholder" loading="lazy"></span>
+      </button>
+      <button class="card" type="button" aria-label="View project 5" data-title="Project 5">
+        <span class="polaroid"><img src="images/placeholder.svg" alt="Project 5 placeholder" loading="lazy"></span>
+      </button>
+      <button class="card" type="button" aria-label="View project 6" data-title="Project 6">
+        <span class="polaroid"><img src="images/placeholder.svg" alt="Project 6 placeholder" loading="lazy"></span>
+      </button>
+      </div>
+    </section>
 
-    <main class="home-layout">
-        <section id="about" class="about-sec">
-            <div class="about-copy">
-                <h1 class="mobile-center-heading">I'm Cedar Tierney. <span><br>a Web Designer,<br>Event Planner,<br>and Content Creator.</span></h1>
-                <p>I pour my heart (and sometimes soul) into creative work. Fun fact, you're looking at an example right now, I coded this website through GitHub. Thanks for stopping by!</p>
-                <div class="btn-box">
-                    <a href="portfolio.html" class="btn-1">View My Work</a>
-                    <a href="#contact" class="btn-2">Contact Me</a>
-                </div>
-            </div>
-        </section>
+    <section class="cta" aria-labelledby="cta-title">
+      <h2 id="cta-title"><span class="caps">Interested in my</span> <span class="script">Work?</span></h2>
+      <button class="contact-btn" type="button" data-open="contact">Contact</button>
+    </section>
+  </main>
 
-<!--portfolio grid-->
+  <footer>
+    <div class="social">
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 0h20a2 2 0 0 1 2 2v20a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zm1.6 9v11.5h3.6V9zm1.8-5.7a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zM9.4 9v11.5H13v-5.7c0-1.5.3-3 2.2-3s1.9 1.700 1.9 3.100v5.600h3.600v-6.300c0-3.100-.7-5.500-4.300-5.500-1.700 0-2.900.9-3.400 1.800V9z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><rect x="1.5" y="1.5" width="21" height="21" rx="6"/><circle cx="12" cy="12" r="5"/><circle cx="18" cy="6" r="1.500" fill="currentColor" stroke="none"/></svg>
+      </a>
+    </div>
+    <nav class="links" aria-label="Footer">
+        <a href="#home">Home</a><span aria-hidden="true">|</span>
+        <a href="#about" data-open="about">About</a><span aria-hidden="true">|</span>
+        <a href="#contact" data-open="contact">Contact</a>
+    </nav>
+    <p class="rights">Cedar Tierney <span aria-hidden="true">|</span> All Rights Reserved</p>
+  </footer>
 
-  <section>
-    <h1 class="mobile-center-heading">Portfolio <span>Collection</span></h1>
-    <p class="portfolio-intro">Design, web, and gatherings I've helped bring to life.</p>
-    <div class="portfolio-filters" id="portfolio-filters" role="group" aria-label="Filter projects"></div>
-    <div class="portfolio-grid" id="portfolio-grid" aria-live="polite"></div>
-  </section>
+  <dialog id="about" aria-labelledby="about-title">
+    <button class="close" type="button" aria-label="Close">&times;</button>
+    <h3 id="about-title">About</h3>
+    <p>Add a short bio here: who you are, what you make and what you're looking for.</p>
+  </dialog>
 
-<!--footer section-->
+  <dialog id="contact" aria-labelledby="contact-title">
+    <button class="close" type="button" aria-label="Close">&times;</button>
+    <h3 id="contact-title">Contact</h3>
+    <form id="contact-form">
+      <label>Name <input name="name" required autocomplete="name"></label>
+      <label>Email <input name="email" type="email" required autocomplete="email"></label>
+      <label>Message <textarea name="message" rows="4" required></textarea></label>
+      <button type="submit">Send</button>
+      <p class="status" role="status"></p>
+    </form>
+  </dialog>
 
-        <footer class="footer">
-            <div class="social">
-                <a href="https://www.instagram.com/rsj_ctierney">
-                    <img src="images/bx-instagram.svg" alt="Instagram">
-                </a>
-                <a href="https://www.linkedin.com/in/cedar-tierney-rsj/">
-                    <img src="images/bx-linkedin.svg" alt="LinkedIn">
-                </a>
-                <a href="https://github.com/velvethyacinth">
-                    <img src="images/bx-github.svg" alt="GitHub">
-                </a>
-            </div>
+  <dialog id="lightbox" aria-labelledby="lightbox-title">
+    <button class="close" type="button" aria-label="Close">&times;</button>
+    <h3 id="lightbox-title"></h3>
+    <img alt="">
+  </dialog>
 
-            <ul class="list">
-                <li><a href="aboutme.html">About</a></li>
-                <li><a href="portfolio.html">Portfolio</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <li><a href="resume.html">Resume</a></li>
-            </ul>
-
-            <p class="copyright">@ 2026 Cedar Tierney | All Rights Reserved</p>
-        </footer>
-    </main>
-
-    <script src="index.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
+
+   
