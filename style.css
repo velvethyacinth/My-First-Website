@@ -101,3 +101,179 @@ form button[type="submit"] { padding: 12px; background: var(--cream); color: #00
   html { scroll-behavior: auto; }
   .polaroid { transition: none; }
 }
+
+/*contact-page*/
+
+body.contact-page {
+  margin: 0;
+  background: #000;
+  color: #fff;
+}
+
+/* The mockup has no top nav. Delete this rule to bring it back. */
+.contact-page nav {
+  display: none;
+}
+
+.contact-page .contact-form {
+  box-sizing: border-box;
+  max-width: 1366px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 55px 0 75px;
+  text-align: center;
+}
+
+.contact-page .contact-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0 10% 0 4.3%;
+  background: none;
+}
+
+.contact-page h1.contact-me {
+  margin: 0;
+  color: #fdf8b8;
+  font-family: "Pinyon Script", cursive;
+  position: relative;
+  top: 19px;
+  font-size: clamp(64px, 10.47vw, 143px);
+  font-weight: 400;
+  line-height: 1;
+  text-align: left;
+}
+
+.contact-page h1.contact-me span {
+  color: inherit;
+  font: inherit;
+}
+
+.contact-page .header-social {
+  display: flex;
+  gap: 10px;
+  margin-top: 38px;
+}
+
+.contact-page .header-social a {
+  display: block;
+}
+
+.contact-page .header-social img {
+  display: block;
+  width: 62px;
+  height: 62px;
+  filter: brightness(0) invert(1); /* turns the icons white */
+}
+
+.contact-page .intro {
+  margin: 16px 0 0;
+  padding: 0 1rem;
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(18px, 2.25vw, 30.7px);
+  font-weight: 200;
+  line-height: 1.5;
+}
+
+/* Line with a diamond at each end */
+.contact-page .divider {
+  position: relative;
+  width: min(450px, 70%);
+  height: 4px;
+  margin: 31px auto 0;
+  background: #fff;
+}
+
+.contact-page .divider::before,
+.contact-page .divider::after {
+  content: "";
+  position: absolute;
+  top: -4px;
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  background: #fff;
+  transform: rotate(45deg);
+}
+
+.contact-page .divider::before { left: -6px; }
+.contact-page .divider::after { right: -6px; }
+
+.contact-page .contact-form form {
+  width: min(966px, 90%);
+  max-width: none;
+  margin: 33px auto 0;
+  padding: 0;
+  background: none;
+  text-align: left;
+}
+
+.contact-page .contact-form label {
+  display: block;
+  margin: 0;
+  color: #fff;
+  font-family: "Fira Code", monospace;
+  font-size: 20px;
+  line-height: 26px;
+}
+
+.contact-page .contact-form input,
+.contact-page .contact-form textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: 0 1rem;
+  border: 0;
+  border-radius: 0;
+  background: #ccc;
+  color: #000;
+  font-family: "Fira Code", monospace;
+  font-size: 18px;
+}
+
+.contact-page #full-name { height: 65px; margin: 14px 0 13px; }
+.contact-page #email     { height: 63px; margin: 9px 0 9px; }
+.contact-page #subject   { height: 79px; margin: 12px 0 14px; }
+
+.contact-page #message {
+  height: 215px;
+  margin-top: 11px;
+  padding: 1rem;
+  resize: vertical;
+}
+
+.contact-page .contact-form input:focus-visible,
+.contact-page .contact-form textarea:focus-visible,
+.contact-page .contact-form button:focus-visible {
+  outline: 3px solid #fdf8b8;
+  outline-offset: 2px;
+}
+
+/* Not in the mockup, but the form needs a way to submit */
+.contact-page .contact-form button {
+  display: block;
+  margin: 32px auto 0;
+  padding: 12px 48px;
+  border: 2px solid #fdf8b8;
+  background: transparent;
+  color: #fdf8b8;
+  font-family: "Fira Code", monospace;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.contact-page .contact-form button:hover {
+  background: #fdf8b8;
+  color: #000;
+}
+
+@media (max-width: 600px) {
+  .contact-page .contact-form { padding-top: 32px; }
+  .contact-page h1.contact-me { top: 0; }
+  .contact-page .contact-header { justify-content: center; padding: 0 1rem; }
+  .contact-page .header-social { margin-top: 16px; }
+.contact-page .header-social img { width: 48px; height: 48px; }
+}
