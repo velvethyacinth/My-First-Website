@@ -26,7 +26,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .menu-toggle { display: none; }
 .name { position: absolute; top: calc(384 * var(--u)); left: 0; right: 0; display: flex; justify-content: center; align-items: baseline; color: var(--cream); font-weight: 400; line-height: 1; transform: translateY(-50%); white-space: nowrap; }
 .first, .dash { font: calc(112 * var(--u)) / 1 var(--display); text-transform: uppercase; }
-.first { letter-spacing: .1em; }
+.first { letter-spacing: .1em; font-weight: 200;}
 .dash { margin: 0 calc(14 * var(--u)) 0 0; transform: scaleX(1.4); }
 .name { padding-left: calc(14 * var(--u)); }
 .last { font: calc(146 * var(--u)) / 1 var(--script); }
