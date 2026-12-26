@@ -32,7 +32,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .last { font: calc(146 * var(--u)) / 1 var(--script); }
 
 /* Portfolio */
-h2 { font-family: var(--display); font-weight: 400; text-transform: uppercase; line-height: 1; }
+h2 { font-family: var(--display); font-weight: 200; text-transform: uppercase; line-height: 1; }
 .portfolio { padding-top: calc(80 * var(--u)); }
 .portfolio h2 { height: calc(228 * var(--u)); text-align: center; font-size: calc(87 * var(--u)); letter-spacing: .02em; }
 .grid { display: grid; grid-template-columns: repeat(3, calc(332 * var(--u))); justify-content: center; gap: calc(70 * var(--u)) calc(92 * var(--u)); }
@@ -42,7 +42,7 @@ h2 { font-family: var(--display); font-weight: 400; text-transform: uppercase; l
 .card:hover .polaroid, .card:focus-visible .polaroid { transform: translateY(-8px); }
 
 /* Call to action */
-.cta { position: relative; width: calc(1366 * var(--u)); height: calc(488 * var(--u)); margin: 0 auto; }
+.cta { position: relative; width: calc(1366 * var(--u)); height: calc(488 * var(--u)); margin: 0 auto; font-weight: 200; }
 .cta span, .contact-btn { position: absolute; white-space: nowrap; line-height: 1; }
 .caps { left: calc(73 * var(--u)); top: calc(82 * var(--u)); font-size: calc(122.5 * var(--u)); }
 .script { left: calc(725 * var(--u)); top: calc(205 * var(--u)); color: var(--cream); font: calc(225 * var(--u)) / 1 var(--script); text-transform: none; }
