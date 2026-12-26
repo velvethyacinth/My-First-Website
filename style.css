@@ -4,7 +4,7 @@
   --white: #fff;
   /* 1 design pixel of the 1366px-wide mockup; scales down with the window */
   --u: min(calc(100vw / 1366), 1px);
-  --display: "Tai Heritage Pro", serif;
+  --display: "Urbanist", serif;
   --script: "Pinyon Script", cursive;
   --mono: "Fira Mono", monospace;
 }
