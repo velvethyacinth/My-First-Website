@@ -1,6 +1,6 @@
 :root {
   --bg: #1b0a02;
-  --cream: #fbf6b8;
+  --cream: #fbf7ba;
   --white: #fff;
   /* 1 design pixel of the 1366px-wide mockup; scales down with the window */
   --u: min(calc(100vw / 1366), 1px);
