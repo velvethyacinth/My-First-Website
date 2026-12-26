@@ -6,12 +6,12 @@
   <title>Contact | Cedar Tierney</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=IBM+Plex+Sans+Thai+Looped:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code&family=Pinyon+Script&family=Poppins:wght@200&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="mobile.css">
   <link rel="stylesheet" href="contact-form.css">
 </head>
-<body>
+<body class="contact-page">
   <nav aria-label="Main navigation">
     <a href="index.html" class="nav-brand"><img src="images/logo.png" alt="Cedar Tierney"></a>
     <ul>
@@ -23,20 +23,30 @@
 
   <main>
     <section id="contact" class="contact-form">
-      <h1 class="contact-me">Contact <span>Me</span></h1>
+      <header class="contact-header">
+        <h1 class="contact-me">Contact <span>Me</span></h1>
+        <div class="header-social">
+          <a href="https://www.linkedin.com/in/cedar-tierney-rsj/" aria-label="LinkedIn"><img src="images/bx-linkedin.svg" alt=""></a>
+          <a href="https://www.instagram.com/rsj_ctierney" aria-label="Instagram"><img src="images/bx-instagram.svg" alt=""></a>
+        </div>
+      </header>
+
+      <p class="intro">Fill out the form below, and I’ll get back to you within 2-3 business days.</p>
+      <div class="divider" aria-hidden="true"></div>
+
       <form action="#" method="post">
-        <div class="input-box">
-          <label class="visually-hidden" for="full-name">Full Name</label>
-          <input id="full-name" name="name" type="text" placeholder="Full Name" autocomplete="name" required>
-          <label class="visually-hidden" for="email">Email</label>
-          <input id="email" name="email" type="email" placeholder="Email" autocomplete="email" required>
-        </div>
-        <div class="input-box">
-          <label class="visually-hidden" for="subject">Subject</label>
-          <input id="subject" name="subject" type="text" placeholder="Subject">
-        </div>
-        <label class="visually-hidden" for="message">Your Message</label>
-        <textarea name="message" id="message" rows="7" placeholder="Your Message" required></textarea>
+        <label for="full-name">Full Name</label>
+        <input id="full-name" name="name" type="text" autocomplete="name" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+
+        <label for="subject">Subject</label>
+        <input id="subject" name="subject" type="text">
+
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message" required></textarea>
+
         <button type="submit" class="btn-6">Send</button>
       </form>
     </section>
@@ -48,8 +58,11 @@
       <a href="https://www.linkedin.com/in/cedar-tierney-rsj/" aria-label="LinkedIn"><img src="images/bx-linkedin.svg" alt=""></a>
       <a href="https://github.com/velvethyacinth" aria-label="GitHub"><img src="images/bx-github.svg" alt=""></a>
     </div>
-    <ul class="list"><li><a href="aboutme.html">About</a></li><li>href="contact.html">Contact</a></li></ul>
-    <p class="copyright">@ 2026 Cedar Tierney | All Rights Reserved</p>
+    <ul class="list">
+      <li><a href="aboutme.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <p class="copyright">&copy; 2026 Cedar Tierney | All Rights Reserved</p>
   </footer>
   <script src="index.js"></script>
 </body>
