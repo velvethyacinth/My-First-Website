@@ -6,9 +6,10 @@
   <title>About Me | Cedar Tierney</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=IBM+Plex+Sans+Thai+Looped:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Pinyon+Script&family=Poppins:wght@200;300&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="mobile.css">
+  <link rel="stylesheet" href="aboutme.css">
 </head>
 <body class="about-page">
   <nav aria-label="Main navigation">
@@ -21,23 +22,31 @@
   </nav>
 
   <main>
-    <h1 class="mobile-center-heading">Hey, <span>Glad You're Here!</span></h1>
-    <div class="about-content">
-      <div class="about-profile-image-box">
-        <img src="images/profile-about-me.PNG" alt="Cedar Tierney">
+    <section class="hero">
+      <div class="slideshow" aria-roledescription="carousel" aria-label="Photos of Cedar">
+        <div class="slides">
+          <!-- Replace these file names with your own photos -->
+          <img class="slide is-active" src="images/profile-about-me.PNG" alt="Cedar Tierney">
+          <img class="slide" src="images/slide-2.jpg" alt="Cedar Tierney, photo 2">
+          <img class="slide" src="images/slide-3.jpg" alt="Cedar Tierney, photo 3">
+        </div>
+        <div class="dots">
+          <button type="button" class="dot" aria-label="Show photo 1" aria-current="true"></button>
+          <button type="button" class="dot" aria-label="Show photo 2"></button>
+          <button type="button" class="dot" aria-label="Show photo 3"></button>
+        </div>
       </div>
-      <p>
-        My name is Cedar, I am 20 years old (21 in two months), and I live in Reno, NV.
-        I moved here ten years ago with my family, and plan to relocate after college.
-        I am finishing up my last year at the University of Nevada, Reno, where I'll be
-        graduating with a Bachelor of Arts in Journalism. In my spare time, you'll find
-        me taking care of my betta fish Vogue, cooking something new, and travelling
-        whenever I can!
-      </p>
-    </div>
+
+      <div class="intro">
+        <h1>Hey There!</h1>
+        <p>I’m Cedar, I am an Event Planner at Truckee Meadows Community College. I graduate in May 2027 with a Bachelor of Arts in Journalism from the University of Nevada, Reno.</p>
+        <!-- Put your resume in the site folder as resume.pdf -->
+        <a class="resume-button" href="resume.pdf">View My Resume</a>
+      </div>
+    </section>
 
     <section class="timeline-section" aria-labelledby="timeline-title">
-      <h2 id="timeline-title" class="mobile-center-heading">Career Development</h2>
+      <h2 id="timeline-title" class="mobile-center-heading">Career Highlights</h2>
       <div class="timeline-items">
         <article class="timeline-item">
           <span class="timeline-dot" aria-hidden="true"></span>
@@ -57,7 +66,7 @@
         <article class="timeline-item">
           <span class="timeline-dot" aria-hidden="true"></span>
           <div class="timeline-date">May 2025</div>
-          <div class="timeline-content"><h3>Lead Peer Mentor</h3><p>I was promoted to Lead Peer Mentor. I then overlooked the Peer Mentor program, assisted the Counseling Center, and facilitated deliveries for the Wizard's Warehouse, a food pantry for student, staff, and faculty.</p></div>
+          <div class="timeline-content"><h3>Lead Peer Mentor</h3><p>I was promoted to Lead Peer Mentor. I then oversaw the Peer Mentor program, assisted the Counseling Center, and facilitated deliveries for the Wizard's Warehouse, a food pantry for students, staff, and faculty.</p></div>
         </article>
         <article class="timeline-item">
           <span class="timeline-dot" aria-hidden="true"></span>
@@ -84,8 +93,13 @@
       <a href="https://www.linkedin.com/in/cedar-tierney-rsj/" aria-label="LinkedIn"><img src="images/bx-linkedin.svg" alt=""></a>
       <a href="https://github.com/velvethyacinth" aria-label="GitHub"><img src="images/bx-github.svg" alt=""></a>
     </div>
-    <ul class="list"><li><a href="aboutme.html">About</a></li><li>href="contact.html">Contact</a></li>
-    <p class="copyright">@ 2026 Cedar Tierney | All Rights Reserved</p>
+    <ul class="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="aboutme.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <p class="copyright">&copy; 2026 Cedar Tierney | All Rights Reserved</p>
   </footer>
+  <script src="aboutme.js"></script>
 </body>
 </html>
