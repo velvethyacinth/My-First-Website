@@ -2,6 +2,7 @@
   --bg: #1b0a02;
   --cream: #fbf7ba;
   --white: #fff;
+  --sage: #a1b473;
   /* 1 design pixel of the 1366px-wide mockup; scales down with the window */
   --u: min(calc(100vw / 1366), 1px);
   --display: "Urbanist", serif;
@@ -46,7 +47,7 @@ h2 { font-family: var(--display); font-weight: 200; text-transform: uppercase; l
 .cta span, .contact-btn { position: absolute; white-space: nowrap; line-height: 1; }
 .caps { left: calc(73 * var(--u)); top: calc(82 * var(--u)); font-size: calc(122.5 * var(--u)); }
 .script { left: calc(725 * var(--u)); top: calc(205 * var(--u)); color: var(--cream); font: calc(225 * var(--u)) / 1 var(--script); text-transform: none; }
-.contact-btn { left: calc(73 * var(--u)); top: calc(230 * var(--u)); width: calc(625 * var(--u)); height: calc(150 * var(--u)); background: var(--cream); color: #000; font-size: calc(52 * var(--u)); letter-spacing: .38em; text-indent: .38em; text-transform: uppercase; }
+.contact-btn { left: calc(73 * var(--u)); top: calc(230 * var(--u)); width: calc(625 * var(--u)); height: calc(150 * var(--u)); background: var(--sage); color: #000; font-size: calc(52 * var(--u)); letter-spacing: .38em; text-indent: .38em; text-transform: uppercase; }
 .contact-btn:hover { background: #fff; }
 
 /* Footer */
