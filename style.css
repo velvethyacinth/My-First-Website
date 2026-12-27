@@ -274,7 +274,17 @@ body.contact-page {
   .contact-page .header-social { margin-top: 16px; }
 .contact-page .header-social img { width: 48px; height: 48px; }
 }
-
+/* Contact page: undo the mobile.css and style.css rules that clash */
+body.contact-page { width: 100%; padding: 0; line-height: normal; }
+.contact-page .contact-form { width: 100%; }
+.contact-page .site-header { min-height: 0; }
+.contact-page .contact-form form { display: block; }
+.contact-page .links { margin: 0; align-items: center; }
+.contact-page footer { flex-direction: column; }
+.contact-page footer .list { list-style: none; }
+@media (max-width: 760px) {
+  .contact-page .site-header { min-height: 80px; }
+}
 /*about me page*/
 body.about-page { margin: 0; background: #000; color: #fff; }
 
