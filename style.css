@@ -19,6 +19,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 /* Hero */
 .hero { position: relative; height: calc(768 * var(--u)); background: url("images/hero.jpg") center / cover no-repeat; }
+.site-header { position: relative; min-height: calc(120 * var(--u)); }
 .topbar { position: absolute; top: calc(53 * var(--u)); right: calc(31 * var(--u)); display: flex; align-items: center; gap: calc(21 * var(--u)); }
 .links { display: flex; gap: .6em; white-space: nowrap; }
 .topbar .links { font-size: max(13px, calc(20.5 * var(--u))); }
@@ -73,6 +74,7 @@ form button[type="submit"] { padding: 12px; background: var(--cream); color: #00
 @media (max-width: 760px) {
   :root { --u: calc(100vw / 760); }
   .hero { height: max(420px, 70vh); }
+  .site-header { min-height: 80px; }
   .menu-toggle { display: block; position: absolute; top: 16px; right: 16px; z-index: 2; padding: 10px 16px; background: var(--bg); }
   .topbar { display: none; top: 64px; right: 16px; z-index: 2; flex-direction: column; gap: 14px; padding: 18px; background: var(--bg); }
   .topbar.open { display: flex; }
@@ -108,11 +110,6 @@ body.contact-page {
   margin: 0;
   background: #000;
   color: #fff;
-}
-
-/* The mockup has no top nav. Delete this rule to bring it back. */
-.contact-page nav {
-  display: none;
 }
 
 .contact-page .contact-form {
@@ -280,9 +277,6 @@ body.contact-page {
 
 /*about me page*/
 body.about-page { margin: 0; background: #000; color: #fff; }
-
-/* Matches the Contact mockup, which has no top nav. Delete to restore it. */
-.about-page nav { display: none; }
 
 .about-page main {
   box-sizing: border-box;

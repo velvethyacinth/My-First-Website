@@ -37,3 +37,32 @@ document.querySelectorAll(".card").forEach((card) => {
   show.addEventListener('focusout', start);
   start();
 })();
+
+const menuToggle = document.querySelector(".menu-toggle");
+const siteNav = document.getElementById("site-nav");
+
+if (menuToggle && siteNav) {
+  menuToggle.addEventListener("click", () => {
+    const expanded = menuToggle.getAttribute("aria-expanded") === "true";
+    menuToggle.setAttribute("aria-expanded", String(!expanded));
+    siteNav.classList.toggle("open", !expanded);
+  });
+
+  siteNav.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      menuToggle.setAttribute("aria-expanded", "false");
+      siteNav.classList.remove("open");
+    });
+  });
+}
+
+document.querySelectorAll(".work-btn[data-open]").forEach((button) => {
+  button.addEventListener("click", () => {
+    const target = document.getElementById(button.dataset.open);
+    if (target && typeof target.showModal === "function") {
+      target.showModal();
+    } else {
+      window.location.href = "contact.html";
+    }
+  });
+});

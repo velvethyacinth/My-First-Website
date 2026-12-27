@@ -12,14 +12,17 @@
   <link rel="stylesheet" href="contact-form.css">
 </head>
 <body class="contact-page">
-  <nav aria-label="Main navigation">
-    <a href="index.html" class="nav-brand"><img src="images/logo.png" alt="Cedar Tierney"></a>
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="aboutme.html">About</a></li>
-      <li><a href="contact.html" aria-current="page">Contact</a></li>
-    </ul>
-  </nav>
+  <header class="site-header" id="home">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <div class="topbar" id="site-nav">
+      <nav class="links" aria-label="Main">
+        <a href="index.html">Home</a><span aria-hidden="true">|</span>
+        <a href="aboutme.html" data-open="about">About</a><span aria-hidden="true">|</span>
+        <a href="contact.html" aria-current="page" data-open="contact">Contact</a>
+      </nav>
+      <button class="work-btn" type="button" data-open="contact">Work with me</button>
+    </div>
+  </header>
 
   <main>
     <section id="contact" class="contact-form">
