@@ -10,6 +10,11 @@
 .home-page .dash { margin-left: calc(28 * var(--u)); }
 .home-page .last { font-size: calc(142 * var(--u)); }
 
+/* Subtle drop shadow on the home page name */
+.hero .name {
+  text-shadow: 3px 3px 6px rgb(0 0 0 / 0.45);
+}
+
 /* Portfolio */
 .home-page .portfolio { padding-top: calc(89 * var(--u)); }
 .home-page .portfolio h2 { height: calc(220 * var(--u)); font-size: calc(73 * var(--u)); line-height: 1; letter-spacing: .06em; }
