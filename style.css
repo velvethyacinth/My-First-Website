@@ -475,3 +475,28 @@ body.about-page { margin: 0; background: #000; color: #fff; }
 .about-page .footer { text-align: center; }
 .about-page .footer a { color: #fff; }
 .about-page .footer .list { padding: 0; list-style: none; }
+/* About page */
+body.about-page { width: 100%; padding: 0; line-height: normal; }
+.about-page .site-header { min-height: 0; }
+.about-page .topbar { top: 16px; }
+.about-page .links { margin: 0; align-items: center; }
+
+/* The home page .hero and h2 styles were leaking onto this page */
+.about-page .hero { height: auto; background: none; }
+.about-page h2 { margin-top: 40px; text-transform: none; }
+
+.about-page h1 { font-size: clamp(56px, 8.7vw, 119px); margin-bottom: 19px; }
+.about-page .hero h1 { line-height: 1.1; }
+.about-page .timeline-section { padding: 0 60px 0 77px; }
+.about-page .timeline-items .timeline-item { padding: 0; }
+.about-page footer { flex-direction: column; gap: 12px; }
+.about-page footer .social,
+.about-page footer .rights { margin: 0; }
+
+@media (max-width: 800px) {
+  .about-page .timeline-section { padding: 0 20px; }
+}
+@media (max-width: 760px) {
+  .about-page .site-header { min-height: 80px; }
+  .about-page .topbar { top: 64px; }
+}
