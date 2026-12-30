@@ -67,3 +67,86 @@ document.querySelectorAll(".work-btn[data-open]").forEach((button) => {
     }
   });
 });
+
+// Replace these sample values with your real 2026 numbers.
+(function () {
+  const population = 20000, students = 1950, planned = 18, executed = 17, sites = 6;
+  const designTypes = [["Flyers", 60], ["Social posts", 55], ["Merchandise", 25], ["Other", 20]];
+  const publications = ["Sample Magazine", "Sample Journal", "Sample Daily"];
+  const skills = [
+    ["Event planning", 92, "Example: ran events from moodboard to teardown."],
+    ["Graphic design", 88, "Example: made flyers, collages and merchandise."],
+    ["Marketing", 80, "Example: promoted events on campus and online."],
+    ["Team leadership", 76, "Example: coordinated volunteers and deadlines."],
+    ["Communication", 72, "Example: worked with vendors and campus partners."]
+  ];
+
+  const root = document.querySelector(".hl");
+  if (!root) return;
+  const $ = id => document.getElementById("hl-" + id);
+  const fmt = n => Math.round(n).toLocaleString("en-US");
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const designs = designTypes.reduce((t, d) => t + d[1], 0);
+  const top = Math.max(...designTypes.map(d => d[1]), 1);
+  const reach = students / population * 100;
+  const rate = executed / planned * 100;
+
+  function add(parent, tag, cls, text) {
+    const el = document.createElement(tag);
+    if (cls) el.className = cls;
+    if (text !== undefined) el.textContent = text;
+    parent.append(el);
+    return el;
+  }
+  const bars = [];
+  function row(parent, tag, label, value, width) {
+    const r = add(parent, tag, "hl-row");
+    add(r, "span", "", label);
+    bars.push([add(add(r, "span", "hl-bar"), "i"), width]);
+    add(r, "span", "", value);
+    return r;
+  }
+
+  $("reachSub").textContent = fmt(students) + " of " + fmt(population) + " students";
+  $("eventsSub").textContent = "of " + planned + " planned in 2026";
+  bars.push([$("reachBar"), reach], [$("eventsBar"), rate]);
+  for (let i = 0; i < sites; i++) add($("pins"), "i");
+  designTypes.forEach(([n, v]) => row($("types"), "div", n, v, v / top * 100));
+  publications.forEach(n => add($("pubList"), "li", "", n));
+  skills.forEach(([n, score, info]) => {
+    const b = row($("skills"), "button", n, score, score);
+    b.type = "button";
+    b.setAttribute("aria-pressed", "false");
+    b.onclick = () => {
+      $("skills").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+      $("skillInfo").textContent = info;
+    };
+  });
+
+  function count(id, to, suffix, decimals) {
+    const start = performance.now();
+    (function frame(now) {
+      const p = still ? 1 : Math.min(1, Math.max(0, (now - start) / 900));
+      const v = to * (1 - Math.pow(1 - p, 3));
+      $(id).textContent = (decimals ? v.toFixed(decimals) : fmt(v)) + (suffix || "");
+      if (p < 1) requestAnimationFrame(frame);
+    })(start);
+  }
+
+  function animate() {
+    count("students", students);
+    count("reach", reach, "%", 1);
+    count("executed", executed);
+    count("sites", sites);
+    count("designs", designs);
+    count("pubs", publications.length);
+    bars.forEach(([el, w]) => el.style.width = Math.min(w, 100) + "%");
+    $("pins").querySelectorAll("i").forEach(p => p.style.transform = "rotate(-45deg) scale(1)");
+  }
+
+  // Start the animation when the section scrolls into view.
+  const watcher = new IntersectionObserver(entries => {
+    if (entries.some(e => e.isIntersecting)) { watcher.disconnect(); animate(); }
+  }, { threshold: 0.1 });
+  watcher.observe(root);
+})();
