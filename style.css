@@ -509,3 +509,22 @@ body.about-page { width: 100%; padding: 0; line-height: normal; }
   .about-page .site-header { min-height: 80px; }
   .about-page .topbar { top: 64px; }
 }
+/* Career highlights stats. Everything is scoped to .hl */
+.hl { margin: 32px 0 56px; padding: 0 60px; color: #fff; font-family: "Poppins", sans-serif; font-weight: 200; text-align: left; }
+.hl .hl-note { margin: 0 0 16px; color: #fdf8b8; text-align: center; }
+.hl-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.hl-card { min-width: 0; padding: 20px; border: 1px solid #444; }
+.hl-wide { grid-column: 1 / -1; }
+.hl h3 { margin: 0; color: #fdf8b8; font: 700 16px/1.4 "Fira Code", monospace; }
+.hl p { margin: 4px 0; color: #fff; font-size: 16px; line-height: 1.5; }
+.hl .hl-big { font: 700 44px/1.3 "Fira Code", monospace; font-variant-numeric: tabular-nums; }
+.hl-bar { display: block; height: 12px; background: #333; }
+.hl-bar i { display: block; width: 0; height: 100%; background: #a2b374; transition: width 1s ease-out; }
+.hl-row { display: grid; grid-template-columns: minmax(0, 9rem) minmax(60px, 1fr) 2rem; gap: 12px; align-items: center; width: 100%; padding: 5px 0; text-align: left; }
+.hl button.hl-row[aria-pressed="true"] { color: #fdf8b8; }
+.hl button:focus-visible { outline: 3px solid #fdf8b8; }
+.hl-pins { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.hl-pins i { width: 26px; height: 26px; border-radius: 50% 50% 50% 0; background: #a2b374; transform: rotate(-45deg) scale(0); transition: transform .5s; }
+.hl ul { margin: 8px 0 0; padding-left: 18px; }
+@media (max-width: 640px) { .hl { padding: 0 16px; } .hl-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .hl * { transition: none !important; } }
