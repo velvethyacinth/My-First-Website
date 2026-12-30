@@ -40,7 +40,7 @@ h2 { font-family: var(--display); font-weight: 200; text-transform: uppercase; l
 .grid { display: grid; grid-template-columns: repeat(3, calc(332 * var(--u))); justify-content: center; gap: calc(70 * var(--u)) calc(92 * var(--u)); }
 .card { display: block; height: calc(428 * var(--u)); background: linear-gradient(var(--bg) 12%, #43332b 40%, #84746a 68%, #e4d3bd 93%, #f1dfc8); }
 .polaroid { display: block; width: calc(223 * var(--u)); height: calc(362 * var(--u)); margin: 0 auto calc(66 * var(--u)); padding: calc(17 * var(--u)) calc(9.5 * var(--u)) 0; background: #f0f1ec; box-shadow: 3px 4px 6px rgb(0 0 0 / .35); transition: transform .25s; }
-.polaroid img { display: block; width: 100%; height: calc(287 * var(--u)); object-fit: cover; }
+.polaroid img { display: block; width: 100%; height: calc(287 * var(--u)); object-fit: contain; }
 .card:hover .polaroid, .card:focus-visible .polaroid { transform: translateY(-8px); }
 
 /* Call to action */
