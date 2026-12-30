@@ -43,6 +43,15 @@ h2 { font-family: var(--display); font-weight: 200; text-transform: uppercase; l
 .polaroid img { display: block; width: 100%; height: calc(287 * var(--u)); object-fit: contain; }
 .card:hover .polaroid, .card:focus-visible .polaroid { transform: translateY(-8px); }
 
+/* Shorter polaroids for the landscape project images */
+.home-page .card { height: auto; }
+.home-page .polaroid { height: auto; padding: calc(10 * var(--u)) calc(9.5 * var(--u)) calc(34 * var(--u)); }
+.home-page .polaroid img { height: auto; aspect-ratio: 224.88 / 191.25; }
+
+@media (max-width: 760px) {
+  .home-page .polaroid { padding: 5% 5% 14%; }
+}
+
 /* Call to action */
 .cta { position: relative; width: calc(1366 * var(--u)); height: calc(488 * var(--u)); margin: 0 auto; font-weight: 200; }
 .cta span, .contact-btn { position: absolute; white-space: nowrap; line-height: 1; }
