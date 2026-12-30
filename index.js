@@ -70,9 +70,9 @@ document.querySelectorAll(".work-btn[data-open]").forEach((button) => {
 
 // Replace these sample values with your real 2026 numbers.
 (function () {
-  const population = 20000, students = 1950, planned = 18, executed = 17, sites = 6;
-  const designTypes = [["Flyers", 60], ["Social posts", 55], ["Merchandise", 25], ["Other", 20]];
-  const publications = ["Sample Magazine", "Sample Journal", "Sample Daily"];
+  const population = 12266, students = 2400, planned = 12, executed = 12, sites = 6;
+  const designTypes = [["Flyers", 11], ["Social posts", 13], ["Merchandise", 9], ["Other", 8]];
+  const publications = ["The Nevada Sagebrush", "The Hitchcock Project", "Reynold's Sandbox"];
   const skills = [
     ["Event planning", 92, "Example: ran events from moodboard to teardown."],
     ["Graphic design", 88, "Example: made flyers, collages and merchandise."],
