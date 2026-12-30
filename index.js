@@ -38,6 +38,7 @@ document.querySelectorAll(".card").forEach((card) => {
   start();
 })();
 
+const CONTACT_EMAIL = "cedar.tierney1@gmail.com";
 const menuToggle = document.querySelector(".menu-toggle");
 const siteNav = document.getElementById("site-nav");
 
