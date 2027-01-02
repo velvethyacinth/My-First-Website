@@ -3,7 +3,7 @@
 
 /* Hero */
 .home-page .topbar { top: calc(68 * var(--u)); right: calc(87 * var(--u)); }
-.home-page .topbar .links { font-weight: 500; color: #000000; }
+.home-page .topbar .links { font-weight: 600; color: #000000; }
 .home-page .hero::after { content: "Photo by Cedar Tierney"; position: absolute; right: calc(23 * var(--u)); bottom: calc(22 * var(--u)); font-size: max(11px, calc(18 * var(--u))); }
 
 .home-page .first, .home-page .dash { font-size: calc(96 * var(--u)); }
