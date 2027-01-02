@@ -294,6 +294,12 @@ body.contact-page { width: 100%; padding: 0; line-height: normal; }
 @media (max-width: 760px) {
   .contact-page .site-header { min-height: 80px; }
 }
+.contact-page .footer { flex-direction: column; gap: 12px; text-align: center; }
+.contact-page .footer .social { margin: 0; }
+.contact-page .footer .social img { width: 32px; height: 32px; filter: brightness(0) invert(1); }
+.contact-page .footer a { color: #fff; }
+.contact-page .footer .list { padding: 0; list-style: none; }
+
 /*about me page*/
 body.about-page { margin: 0; background: #000; color: #fff; }
 
